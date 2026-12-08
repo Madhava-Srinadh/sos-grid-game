@@ -31,4 +31,4 @@ Run npm test for rules and real WebSocket clients against isolated in-memory dat
 
 ## Render
 
-Live URL pending GitHub authentication and deployment. Connect main to Render using the included Blueprint, or select a free Node web service with npm ci && npm run build, npm start and /health. Enable auto-deploy on commit. Use one instance. The client uses the same origin for WebSocket upgrades and polling. Verify /health and run the browser test against the assigned HTTPS origin. Free hosting may sleep and lose local SQLite data when the instance is replaced. Durable production rooms require persistent storage.
+[Play SOS Grid](https://sos-grid-game.onrender.com) Connect main to Render using the included Blueprint, or select a free Node web service with npm ci && npm run build, npm start and /health. Enable auto-deploy on commit. Use one instance. The client uses the same origin for WebSocket upgrades and polling. Verify /health and run the browser test against the assigned HTTPS origin. Free hosting may sleep and lose local SQLite data when the instance is replaced. Durable production rooms require persistent storage.
